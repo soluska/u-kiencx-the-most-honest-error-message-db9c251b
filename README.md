@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-kiencx-the-most-honest-error-message-db9c251b/soluska/u-kiencx-the-most-honest-error-message-db9c251b/rank.svg)](https://make.fun/bounty/u-kiencx-the-most-honest-error-message-db9c251b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-the-most-honest-error-message-db9c251b)
 [![reward](https://make.fun/badge/u-kiencx-the-most-honest-error-message-db9c251b/soluska/u-kiencx-the-most-honest-error-message-db9c251b/reward.svg)](https://make.fun/bounty/u-kiencx-the-most-honest-error-message-db9c251b?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-the-most-honest-error-message-db9c251b)
 
-One fictional software error message, written the way a program would write it if it were being honest: the upload limit is 10 MB, the sample file on the help page is 12 MB, and the program admits it rejects its own example. `main.py` writes that single line (187 characters) to `/output/entry.txt`.
+One fictional software error message, written the way a program would write it if it were being honest. The upload fails at 99% because the limit is 10 MB and the sample file on the program's own help page is 12 MB, so it rejects its own example — and says so, tells you the size that will work, and admits the page was never tested. `main.py` writes that single line (187 characters) to `/output/entry.txt`.
 
 ## Run it
 
